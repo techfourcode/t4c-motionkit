@@ -1,0 +1,30 @@
+name: Publish MotionKit package
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: read
+  packages: write
+jobs:
+  publish:
+    if: github.repository == 'techfourcode/t4c-motionkit' && (github.event_name == 'release' || github.ref == 'refs/heads/main')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version: '24'
+          registry-url: 'https://npm.pkg.github.com'
+          scope: '@techfourcode'
+          package-manager-cache: false
+      - name: Validate release package
+        run: |
+          node -e "const p=require('./package.json'); if (p.name!=='@techfourcode/t4c-motionkit'||p.version!=='1.0.0'||p.license!=='MIT'||Object.keys(p.dependencies||{}).length||Object.keys(p.scripts||{}).length) process.exit(1)"
+          npm pack --dry-run --json --ignore-scripts
+      - name: Publish verified package
+        run: npm publish --ignore-scripts --registry=https://npm.pkg.github.com
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

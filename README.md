@@ -110,3 +110,15 @@ T4C MotionKit is an independently authored, self-contained Tech4Code workflow. N
 ## License
 
 Released under the [MIT License](LICENSE). Copyright (c) 2026 Tech4Code.
+
+## Versioned distributions
+
+- GitHub Release: download the portable skill ZIP for installation without npm.
+- GitHub Packages: `@techfourcode/t4c-motionkit` is a versioned distribution of the same original skill, including the galleries, guides and MIT license.
+- Registry downloads use GitHub Packages authentication. Configure your existing GitHub Packages access locally, then run:
+
+  ```sh
+  npm install @techfourcode/t4c-motionkit@1.0.0 --registry=https://npm.pkg.github.com
+  ```
+
+Copy the package's skill files from `node_modules/@techfourcode/t4c-motionkit/` to your supported tool's skill folder as described in [INSTALL.md](INSTALL.md). Installing the package does not execute any scripts or activate an AI tool automatically.

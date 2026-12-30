@@ -1,0 +1,38 @@
+{
+  "name": "@techfourcode/t4c-motionkit",
+  "version": "1.0.0",
+  "description": "Portable MIT-licensed AI motion design skill and 30 original UI interaction studies.",
+  "license": "MIT",
+  "author": "Tech4Code",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/techfourcode/t4c-motionkit.git"
+  },
+  "homepage": "https://github.com/techfourcode/t4c-motionkit",
+  "bugs": {
+    "url": "https://github.com/techfourcode/t4c-motionkit/issues"
+  },
+  "keywords": [
+    "ui",
+    "motion",
+    "animation",
+    "agent-skill",
+    "design-system",
+    "accessibility"
+  ],
+  "files": [
+    "SKILL.md",
+    "PORTABLE-PROMPT.md",
+    "INSTALL.md",
+    "LICENSE",
+    "examples/",
+    "guides/",
+    "references/",
+    "assets/",
+    "dist/t4c-motionkit.zip"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com",
+    "access": "public"
+  }
+}
