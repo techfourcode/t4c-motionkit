@@ -44,6 +44,13 @@ Before calling work complete:
 - Check console errors and layout shifts; prefer smooth movement over visual complexity.
 - Compare before and after from the user's actual entry point. Report what was tested, what changed, remaining limits and any unverified behavior.
 
+## Optional seekable rendering
+- Only when a study needs frame export, separate time-based drawing from live
+  input. Use an explicit palette and target, and compare a repeated frame after
+  seeking elsewhere. See guides/seekable-rendering.md and the Frame Inspector.
+- Keep ordinary controls on their existing motion system. Do not add duplicate
+  transitions or simulated progress to real data.
+
 ## Delivery
 Provide a short motion direction, implemented component list, tests and local demo links. When the user requests preview first, provide preview and wait before broad rollout. Never claim a live deployment or test result without verification.
 

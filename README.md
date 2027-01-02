@@ -57,6 +57,16 @@ Explore Signal Hero, Arc Type, Chapter Shift, Scroll Atlas, Lumen Panel and Stat
 
 [Black Studio screenshot](assets/studio-gallery-black.png) · [Mobile Studio screenshot](assets/studio-mobile.png)
 
+## Optional frame inspector
+
+[Open the seekable state study](examples/frame-inspector.html) and
+[read the rendering contract](guides/seekable-rendering.md). One timeline drives
+a clearly labelled transfer illustration. Play, scrub, switch monochrome
+palettes, or save the current PNG frame. This is not a video encoder.
+
+Run the deterministic drawing-command checks with `node --test scripts/test-frame-inspector.cjs`. Browser pixel
+comparison and encoded-video checks remain separate validation steps.
+
 ## What it covers
 - Editorial reveals, cinematic scroll experiences and precision micro-interactions
 - Navigation, dropdowns, hover/touch feedback, page transitions and state changes
